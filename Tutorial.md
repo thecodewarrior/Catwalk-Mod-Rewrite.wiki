@@ -10,6 +10,7 @@
 * Right-click any side of a catladder to disable/enable it
 * - On a Catwalk, the side hit boxes shrink down to about a quarter block high
 * - On a Caged Ladder, the side hit boxes shrink down towards the ladder side, and the ladder/front sides shrink down sideways toward the center 
+* If the side of a catladder is disabled, it's hotbox won't show unless you're holding a compatible wrench
 * Right-click on the bottom of a catladder to disable it, the hotbox of the bottom will shrink down to a small square.
 
 #### Other information
